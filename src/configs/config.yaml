@@ -1,0 +1,17 @@
+project: "Post-Quantum Cryptography (PQC) - Side-Channel Anomaly Detection"
+seeds: [42, 102, 202, 302, 402]
+n_folds: 5
+test_size: 3000
+bootstrap_iterations: 1000
+confidence_level: 0.95
+thresholds:
+  default: 0.5
+  target_fpr: 0.01
+cnn_transformer:
+  epochs: 20
+  batch_size: 64
+  lr: 0.001
+  d_model: 64
+  nhead: 4
+  num_layers: 2
+  dropout: 0.2
